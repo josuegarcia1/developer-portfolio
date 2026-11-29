@@ -42,7 +42,7 @@ Sin backend, base de datos ni autenticación.
 
 ## Estado
 
-V1.2 — diseño aprobado y CV público V1.2 incorporado, con integridad del PDF verificada. Producción READY; build, lint, TypeScript y rutas principales comprobados. Pendientes: pruebas de navegador multidispositivo, Lighthouse y acceso anónimo independiente. P01/P02 siguen planificados.
+V1.2 — P00 cerrado y aceptado funcionalmente por el propietario el 29 de noviembre de 2026. Producción operativa, CV público V1.2 disponible y seis pruebas manuales de aceptación confirmadas. Auditoría Lighthouse y pruebas independientes multidispositivo pendientes de mantenimiento; sin puntuaciones inventadas. P01 iniciado en planificación; P02 planificado.
 
 [Portafolio en Vercel](https://developer-portfolio-kappa-eosin.vercel.app)
 
@@ -54,6 +54,7 @@ V1.2 — diseño aprobado y CV público V1.2 incorporado, con integridad del PDF
 - [Validación V1.1](docs/validation-v1.1.md)
 - [Publicación CV V1.2](docs/cv-publication-v1.md)
 - [Auditoría final V1.2](docs/quality-v1.2.md)
+- [Acta de cierre V1.2](docs/closure-v1.2.md)
 - [Arquitectura](docs/architecture-v1.md)
 
 ## Licencia

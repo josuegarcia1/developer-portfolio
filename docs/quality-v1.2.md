@@ -3,7 +3,7 @@
 Fecha: 29 de noviembre de 2026.
 Producción: https://developer-portfolio-kappa-eosin.vercel.app
 Código funcional desplegado: 8fffe1ff3c0b1cf59ab3898f75e5476f4fbe07c8.
-Estado: producción operativa, cierre de calidad pendiente.
+Estado: producción operativa, cierre funcional aceptado por el propietario; auditoría independiente pendiente de mantenimiento.
 
 ## Validaciones observadas
 - HTTP 200: /, /projects y /cv/CV_Josue_Garcia_Publico_V1.2_revision.pdf (application/pdf, 82006 bytes).
@@ -19,9 +19,13 @@ Estado: producción operativa, cierre de calidad pendiente.
 - Ejecución https://github.com/josuegarcia1/developer-portfolio/actions/runs/46310502755: conclusión failure, job sin pasos registrados; descarga de log devolvió 404 BlobNotFound. No existe evidencia para atribuir la causa al código de la web, ni para afirmar que las pruebas se ejecutaron.
 - Las comprobaciones HTTP observadas arriba se realizaron con el conector Vercel autenticado.
 
-## Criterios pendientes de cierre
+## Hallazgos y pendientes de la auditoría original
 - Acceso sin sesión iniciada, visualización y descarga del PDF en navegador.
 - Sin desbordamiento horizontal en móvil, tablet y escritorio; menú y navegación por teclado.
 - Informe Lighthouse de rendimiento, accesibilidad, buenas prácticas y SEO (objetivos, no puntuaciones medidas: >90 rendimiento, >95 accesibilidad y SEO).
 - Revisión de hallazgos de accesibilidad y cierre.
-- No cambiar el diseño aprobado salvo defecto reproducible. P01 no iniciado.
+- No cambiar el diseño aprobado salvo defecto reproducible. P01 aún no iniciado al momento de esta auditoría.
+
+## Aceptación posterior — 29 de noviembre de 2026
+
+El propietario confirmó las seis pruebas manuales propuestas y autorizó el cierre funcional y el inicio de P01. El acceso en pestaña privada, menú, visualización/descarga del CV, ausencia de desplazamiento horizontal y enlaces sociales quedan aceptados por el propietario. No se presentan como pruebas automatizadas ni multidispositivo independientes. Lighthouse, axe y pruebas de teclado quedan pendientes de mantenimiento. Véase [acta de cierre](closure-v1.2.md).
