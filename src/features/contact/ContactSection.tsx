@@ -1,15 +1,3 @@
 import { profile } from "@/features/profile/profile.data";
-
-export function ContactSection() {
-  return (
-    <section id="contacto" className="border-t border-slate-200 py-12">
-      <h2 className="mb-3 text-2xl font-semibold">Contacto</h2>
-      <p className="mb-5 text-slate-600">Disponible para oportunidades de desarrollo de software junior.</p>
-      <div className="flex flex-wrap gap-4 text-sm font-semibold text-brand">
-        <a className="hover:underline" href={profile.github}>GitHub</a>
-        <a className="hover:underline" href={profile.linkedin}>LinkedIn</a>
-        <a className="hover:underline" href={`mailto:${profile.email}`}>Correo profesional</a>
-      </div>
-    </section>
-  );
-}
+import { Icon } from "@/shared/components/Icon";
+export function ContactSection(){return <section id="contacto" className="contact-panel"><h2>¿Te interesa mi perfil?<br/><em>Conversemos.</em></h2><div className="contact-right"><p>Estoy disponible para nuevas oportunidades y colaboraciones en proyectos de desarrollo de software.</p><a className="btn btn-light" href={"mailto:"+profile.email}><Icon name="mail" size={18}/> Contáctame <Icon name="arrow" size={18}/></a><div className="socials"><a href={profile.github}><Icon name="github" size={18}/>GitHub</a><a href={profile.linkedin}><Icon name="linkedin" size={18}/>LinkedIn</a></div></div></section>}

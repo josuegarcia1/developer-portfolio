@@ -1,13 +1,4 @@
+import Image from "next/image";
 import { profile } from "./profile.data";
-
-export function AboutSection() {
-  return (
-    <section id="sobre-mi" className="border-t border-slate-200 py-12">
-      <h2 className="mb-5 text-2xl font-semibold">Sobre mí</h2>
-      <p className="mb-6 max-w-3xl leading-7 text-slate-600">{profile.about}</p>
-      <h3 className="mb-2 font-semibold">Formación</h3>
-      <p className="mb-2 text-slate-600">{profile.education}</p>
-      <p className="text-slate-600">{profile.languages}</p>
-    </section>
-  );
-}
+import { Icon } from "@/shared/components/Icon";
+export function AboutSection(){return <section id="sobre-mi" className="section about-grid"><div className="about-image"><Image src="/images/andes.svg" alt="Ilustración de la cordillera de los Andes" width={550} height={320}/></div><div className="about-copy"><h2 className="section-title">Sobre mí</h2><p>{profile.about}</p><p>{profile.education}</p><div className="strengths">{[{icon:"target",title:"Enfoque",text:"Resolver problemas"},{icon:"chart",title:"Aprendizaje",text:"Continuo"},{icon:"people",title:"Trabajo",text:"En equipo"}].map(s=><div className="strength" key={s.title}><Icon name={s.icon} size={27}/><span><strong>{s.title}</strong>{s.text}</span></div>)}</div></div></section>}

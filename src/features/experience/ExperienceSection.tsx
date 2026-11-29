@@ -1,12 +1,2 @@
 import { experience } from "./experience.data";
-
-export function ExperienceSection() {
-  return (
-    <section id="experiencia" className="border-t border-slate-200 py-12">
-      <h2 className="mb-6 text-2xl font-semibold">Experiencia profesional</h2>
-      <div className="space-y-6 border-l-2 border-slate-200 pl-5">
-        {experience.map((item) => <article key={item.company}><h3 className="font-semibold">{item.role}</h3><p className="mt-1 text-sm text-muted">{item.company} · {item.period}</p><p className="mt-2 text-sm leading-6 text-slate-600">{item.description}</p></article>)}
-      </div>
-    </section>
-  );
-}
+export function ExperienceSection(){return <section id="experiencia" className="section"><div className="section-head"><h2 className="section-title">Experiencia profesional</h2></div><div className="timeline">{experience.slice(0,3).map(item=><article className="timeline-row" key={item.company}><span className="period">{item.period}</span><div><h3>{item.company}</h3><p>{item.role}</p></div><p>{item.description}</p></article>)}</div><details className="mt-2"><summary className="cursor-pointer text-sm font-semibold text-brand">Ver trayectoria completa</summary><div className="timeline">{experience.slice(3).map(item=><article className="timeline-row" key={item.company}><span className="period">{item.period}</span><div><h3>{item.company}</h3><p>{item.role}</p></div><p>{item.description}</p></article>)}</div></details></section>}

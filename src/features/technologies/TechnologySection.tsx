@@ -1,18 +1,4 @@
+import { Icon } from "@/shared/components/Icon";
 import { technologies } from "./technologies.data";
-
-export function TechnologySection() {
-  return (
-    <section id="tecnologias" className="border-t border-slate-200 py-12">
-      <h2 className="mb-2 text-2xl font-semibold">Tecnologías</h2>
-      <p className="mb-6 text-sm text-muted">Conocimientos técnicos y herramientas de desarrollo.</p>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {technologies.map(({ area, items }) => (
-          <article key={area} className="rounded-lg bg-panel p-5">
-            <h3 className="mb-3 font-semibold">{area}</h3>
-            <ul className="flex flex-wrap gap-2">{items.map((item) => <li key={item} className="rounded-md border border-slate-200 bg-white px-2 py-1 text-xs text-slate-700">{item}</li>)}</ul>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
+const specialties=[{title:"Frontend",icon:"monitor",items:"React · Next.js · TypeScript · Tailwind"},{title:"Backend",icon:"server",items:"Python · FastAPI · Node.js · Express"},{title:"Mobile",icon:"phone",items:"Flutter · Dart · GetX"},{title:"Engineering",icon:"chip",items:"Electrónica · Automatización · IoT"}];
+export function TechnologySection(){return <section id="tecnologias" className="section"><div className="section-head"><h2 className="section-title">Especialidades</h2><a className="text-link" href="#stack-completo">Ver stack completo <Icon name="arrow" size={17}/></a></div><div className="specialties">{specialties.map(s=><article className="specialty" key={s.title}><Icon name={s.icon} size={29}/><h3>{s.title}</h3><p>{s.items}</p></article>)}</div><details id="stack-completo" className="mt-4 rounded-xl border border-[#ded8ce] px-4 py-3"><summary className="cursor-pointer font-semibold text-sm">Tecnologías y herramientas</summary><div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{technologies.map(t=><div key={t.area}><h3 className="font-semibold">{t.area}</h3><p className="text-sm text-muted">{t.items.join(" · ")}</p></div>)}</div></details></section>}

@@ -10,14 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return (
-    <html lang="es">
-      <body>
-        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-20 focus:bg-white focus:p-4">Saltar al contenido</a>
-        <Header />
-        <main id="main" className="mx-auto min-h-[70vh] max-w-5xl px-5 sm:px-8">{children}</main>
-        <Footer />
-      </body>
-    </html>
-  );
+  return <html lang="es"><body><a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-4">Saltar al contenido</a><Header/><main id="main" className="shell min-h-[70vh]">{children}</main><Footer/></body></html>;
 }

@@ -1,22 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { profile } from "@/features/profile/profile.data";
-import { ResumeLink } from "@/features/resume/ResumeLink";
-
-export function Hero() {
-  return (
-    <section className="max-w-3xl py-16 sm:py-24" aria-labelledby="intro-title">
-      <p className="mb-4 text-xs font-bold uppercase tracking-widest text-brand">{profile.title}</p>
-      <h1 id="intro-title" className="mb-5 text-4xl font-bold tracking-tight sm:text-6xl">Hola, soy {profile.name}.</h1>
-      <p className="mb-7 max-w-2xl text-lg leading-8 text-slate-600">{profile.introduction}</p>
-      <div className="flex flex-wrap items-center gap-3">
-        <Link href="/projects" className="rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-blue-800">Ver proyectos</Link>
-        <ResumeLink />
-      </div>
-      <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
-        <a href={profile.github} className="font-medium hover:text-brand">GitHub</a>
-        <a href={profile.linkedin} className="font-medium hover:text-brand">LinkedIn</a>
-        <span>{profile.location}</span>
-      </div>
-    </section>
-  );
-}
+import { Icon } from "@/shared/components/Icon";
+export function Hero(){return <><section className="hero" aria-labelledby="intro-title"><div className="hero-copy"><span className="availability"><i/>Disponible para oportunidades laborales</span><h1 id="intro-title">{profile.name}</h1><p className="hero-role editorial">Software Developer &amp;<br/>Electronic Engineer</p><p className="hero-description">Desarrollador orientado a frontend, backend y aplicaciones móviles, con una sólida base en ingeniería y experiencia técnica.</p><div className="hero-actions"><Link href="/projects" className="btn btn-primary">Ver proyectos <Icon name="arrow" size={18}/></Link><Link href="/#contacto" className="btn btn-outline"><Icon name="mail" size={17}/> Contactar</Link></div><div className="socials"><a href={profile.github}><Icon name="github" size={18}/>GitHub</a><a href={profile.linkedin}><Icon name="linkedin" size={18}/>LinkedIn</a><span><Icon name="pin" size={18}/>{profile.location}</span></div></div><div className="hero-art"><Image src="/images/workspace.svg" alt="Ilustración de un escritorio de desarrollo con portátil, planta y cuaderno" width={760} height={520} priority/></div></section><div className="statbar" aria-label="Resumen profesional">{[{icon:"code",title:"Web & mobile",sub:"Desarrollo de software"},{icon:"layers",title:"4 áreas",sub:"Especialidades técnicas"},{icon:"calendar",title:"Ingeniería",sub:"Experiencia profesional"},{icon:"rocket",title:"Aprendizaje",sub:"Mejora continua"}].map(s=><div className="stat" key={s.title}><Icon name={s.icon} size={29}/><div><strong>{s.title}</strong><small>{s.sub}</small></div></div>)}</div></>}
