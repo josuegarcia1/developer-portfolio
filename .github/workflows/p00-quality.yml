@@ -1,0 +1,93 @@
+name: P00 final production quality
+on:
+  push:
+    branches: [qa/p00-final-validation]
+    paths: ['.github/workflows/p00-quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BASE_URL: https://developer-portfolio-kappa-eosin.vercel.app
+    steps:
+      - name: Check anonymous HTTP access
+        run: |
+          set -eu
+          curl --fail --silent --show-error --max-time 30 "$BASE_URL/" -o /tmp/p00.html
+          grep -q 'Descargar CV' /tmp/p00.html
+          curl --fail --silent --show-error --max-time 30 "$BASE_URL/cv/CV_Josue_Garcia_Publico_V1.2_revision.pdf" -o /tmp/p00-cv.pdf
+          echo '127323620c8600cc0fdcba2adb11e84c1305eb069e910933f11f75a567820454  /tmp/p00-cv.pdf' | sha256sum --check
+          echo "Anonymous homepage and PDF passed"
+      - name: Prepare isolated QA tools
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/portfolio-qa"
+          cd "$RUNNER_TEMP/portfolio-qa"
+          npm install --no-save --no-audit --no-fund playwright@1.56.1 @axe-core/playwright@4.10.2 lighthouse@12.8.2
+          command -v google-chrome
+          google-chrome --version
+      - name: Test responsive layout and interaction
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/portfolio-qa"
+          cat > checks.cjs <<'JS'
+          const assert = require('node:assert/strict');
+          const { chromium } = require('playwright');
+          const { AxeBuilder } = require('@axe-core/playwright');
+          (async () => {
+            const browser = await chromium.launch({ channel: 'chrome', headless: true });
+            const failures = [];
+            for (const width of [375, 390, 768, 1024, 1440]) {
+              const ctx = await browser.newContext({ viewport: { width, height: 900 }, acceptDownloads: true });
+              const page = await ctx.newPage();
+              try {
+                const response = await page.goto(process.env.BASE_URL, { waitUntil: 'networkidle', timeout: 30000 });
+                assert.equal(response.status(), 200);
+                assert.equal(await page.locator('h1').innerText(), 'Josué García');
+                await page.locator('img').evaluateAll(imgs => imgs.forEach(i => i.loading = 'eager'));
+                await page.waitForFunction(() => [...document.images].every(i => i.complete));
+                const metrics = await page.evaluate(() => ({
+                  viewport: innerWidth, pageWidth: document.documentElement.scrollWidth,
+                  brokenImages: [...document.images].filter(i => i.naturalWidth === 0).length
+                }));
+                console.log(JSON.stringify({ width, ...metrics }));
+                if (metrics.pageWidth > width + 1 || metrics.brokenImages) failures.push('layout/image issue at ' + width);
+                if (width <= 650) {
+                  await page.locator('.mobile-menu summary').click();
+                  assert.equal(await page.locator('.mobile-menu').getAttribute('open'), '');
+                  await page.locator('.mobile-menu nav a').filter({ hasText: 'Experiencia' }).click();
+                  await page.waitForURL('**/#experiencia');
+                  console.log('Mobile menu navigation passed');
+                }
+                const audit = await new AxeBuilder({ page }).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
+                console.log(JSON.stringify({ width, axe: audit.violations.map(v => ({ id: v.id, impact: v.impact, nodes: v.nodes.length })) }));
+                if (audit.violations.length) failures.push('axe findings at ' + width);
+                await page.goto(process.env.BASE_URL, {waitUntil:'networkidle'});
+                const downloadPromise = page.waitForEvent('download');
+                await page.locator('main a[download]').click();
+                const download = await downloadPromise;
+                assert.equal(download.suggestedFilename(), 'CV_Josue_Garcia.pdf');
+                await page.goto(process.env.BASE_URL + '/projects');
+                assert.equal(await page.locator('h1').innerText(), 'Proyectos');
+              } catch (error) { failures.push(width + ': ' + error.message); }
+              finally { await ctx.close(); }
+            }
+            await browser.close();
+            if (failures.length) throw new Error(failures.join('; '));
+          })().catch(e => { console.error(e); process.exitCode = 1; });
+          JS
+          node checks.cjs
+      - name: Measure Lighthouse mobile and desktop
+        if: always()
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/portfolio-qa"
+          export CHROME_PATH="$(command -v google-chrome)"
+          for mode in mobile desktop; do
+            if [ "$mode" = desktop ]; then extra=--preset=desktop; else extra=; fi
+            ./node_modules/.bin/lighthouse "$BASE_URL/" $extra --quiet --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path="$mode.json"
+            MODE="$mode" node -e 'const x=require("./"+process.env.MODE+".json"); if(x.runtimeError) throw Error(x.runtimeError.message); console.log(JSON.stringify({mode:process.env.MODE,finalUrl:x.finalDisplayedUrl,scores:Object.fromEntries(Object.entries(x.categories).map(([k,v])=>[k,Math.round(v.score*100)]))}));'
+          done
