@@ -15,7 +15,7 @@ Next.js 16, React 19, TypeScript, Tailwind CSS 4, GitHub y Vercel.
 Requisitos: Node.js 22.x y npm.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -29,7 +29,7 @@ npm run typecheck
 npm run build
 ```
 
-La primera instalación debe generar package-lock.json, que debe añadirse al repositorio antes del cierre. A partir de ese momento usar npm ci.
+Las dependencias están fijadas en package-lock.json. Usar npm ci para instalaciones reproducibles.
 
 ## Arquitectura
 
@@ -42,7 +42,7 @@ Sin backend, base de datos ni autenticación.
 
 ## Estado
 
-V1.0 — primera implementación desplegada para validación. Build, lint, TypeScript y rutas básicas verificados en Vercel para el commit `fa19c5f`. Pendientes: pruebas visuales, verificación anónima, CV público aprobado, lockfile y validación del ajuste de Node.js 22. Catálogo vacío hasta finalizar proyectos.
+V1.0 — primera implementación desplegada para validación. Build, lint, TypeScript y rutas básicas verificados en Vercel para el commit `fa19c5f`. Pendientes: pruebas visuales, verificación anónima, CV público aprobado, validación final con npm ci. Preview con Node.js 22 compilada correctamente; lockfile recuperado y comprobado.. Catálogo vacío hasta finalizar proyectos.
 
 [Portafolio en Vercel](https://developer-portfolio-kappa-eosin.vercel.app)
 
