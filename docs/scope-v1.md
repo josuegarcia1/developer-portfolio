@@ -1,6 +1,6 @@
 # P00 — Portafolio Profesional V1.0
 
-Estado: propuesta pendiente de aprobación.
+Estado: aprobado por el propietario el 29 de noviembre de 2026.
 Objetivo: presentar competencias técnicas, trayectoria profesional y proyectos finalizados a reclutadores.
 
 ## Alcance funcional
@@ -21,7 +21,7 @@ Objetivo: presentar competencias técnicas, trayectoria profesional y proyectos 
 - Diseño adaptable a móvil y escritorio, navegación por teclado y contraste legible.
 - Los proyectos se incorporarán tras su cierre y verificación. Si no existen, mostrar un estado vacío honesto; no enlaces ficticios.
 - El CV público se seleccionará y revisará antes de publicar; evitar datos personales innecesarios.
-- Idioma inicial propuesto: español; nombres de tecnologías y repositorios en inglés.
+- Idioma inicial: español; nombres de tecnologías y repositorios en inglés.
 
 ## Arquitectura y restricciones
 Next.js, React, TypeScript, Tailwind CSS; organización por funcionalidades. Contenido estático tipado, sin backend, base de datos, autenticación, servicios de pago ni Codex. No crear capas que no tengan una responsabilidad real. Despliegue previsto en Vercel.
