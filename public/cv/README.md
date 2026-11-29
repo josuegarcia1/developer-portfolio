@@ -1,11 +1,8 @@
-# CV público aprobado
+# CV público
 
-Colocar exclusivamente el PDF público aprobado por el propietario, con el nombre original:
+Archivo autorizado: CV_Josue_Garcia_Publico_V1.2_revision.pdf
+Tamaño: 82006 bytes.
+SHA-256: 127323620c8600cc0fdcba2adb11e84c1305eb069e910933f11f75a567820454
+Git blob: 23f14851bc039c3758404098f055cfe13265b1f3
 
-CV_Josue_Garcia_Publico_V1.0_revision.pdf
-
-Tamaño: 66019 bytes.
-SHA-256: c0e61fed8b41eafbb3851d90366ecd7a25021abcb48d12769019108dc06d76a6
-Git blob SHA-1: 55f10c6c0f6dc9c930421af63c5f0a4033be8395
-
-No cargar otras versiones privadas. El código verifica la identidad del archivo antes de mostrar enlaces.
+Verificado contra el PDF entregado al propietario. No cargar CV privados.
