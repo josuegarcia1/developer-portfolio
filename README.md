@@ -53,6 +53,7 @@ V1.2 — diseño aprobado y CV público V1.2 incorporado, con integridad del PDF
 - [Rediseño V1.1](docs/design-v1.1.md)
 - [Validación V1.1](docs/validation-v1.1.md)
 - [Publicación CV V1.2](docs/cv-publication-v1.md)
+- [Auditoría final V1.2](docs/quality-v1.2.md)
 - [Arquitectura](docs/architecture-v1.md)
 
 ## Licencia
