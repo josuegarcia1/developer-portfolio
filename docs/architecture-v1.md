@@ -1,6 +1,6 @@
 # P00 — Arquitectura V1.0
 
-Estado: propuesta técnica para revisión.
+Estado: aprobado por el propietario el 29 de noviembre de 2026.
 
 ## Principios
 Next.js App Router, React, TypeScript y Tailwind CSS. Organización por funcionalidades. Sitio estático sin backend, autenticación, base de datos ni servicios de pago. Desarrollo conjunto sin Codex.

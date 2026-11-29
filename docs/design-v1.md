@@ -1,6 +1,6 @@
 # P00 — Diseño visual V1.0
 
-Estado: especificación propuesta para revisión.
+Estado: aprobado por el propietario el 29 de noviembre de 2026.
 Alcance funcional aprobado: docs/scope-v1.md.
 
 ## Identidad visual
