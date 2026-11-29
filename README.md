@@ -8,11 +8,11 @@ Presentar proyectos finalizados y conocimientos técnicos a través de un sitio 
 
 ## Stack
 
-Next.js 16, React 19, TypeScript, Tailwind CSS 4, GitHub y Vercel (despliegue pendiente).
+Next.js 16, React 19, TypeScript, Tailwind CSS 4, GitHub y Vercel.
 
 ## Desarrollo local
 
-Requisitos: Node.js 22 o superior y npm.
+Requisitos: Node.js 22.x y npm.
 
 ```bash
 npm install
@@ -42,7 +42,9 @@ Sin backend, base de datos ni autenticación.
 
 ## Estado
 
-V1.0 — implementación inicial; compilación y pruebas pendientes. Catálogo vacío hasta finalizar proyectos. CV pendiente de seleccionar y aprobar para publicación.
+V1.0 — primera implementación desplegada para validación. Build, lint, TypeScript y rutas básicas verificados en Vercel para el commit `fa19c5f`. Pendientes: pruebas visuales, verificación anónima, CV público aprobado, lockfile y validación del ajuste de Node.js 22. Catálogo vacío hasta finalizar proyectos.
+
+[Portafolio en Vercel](https://developer-portfolio-kappa-eosin.vercel.app)
 
 ## Documentación
 
