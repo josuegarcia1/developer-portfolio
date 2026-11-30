@@ -42,7 +42,7 @@ Sin backend, base de datos ni autenticación.
 
 ## Estado
 
-V1.2 — P00 cerrado y aceptado funcionalmente por el propietario el 29 de noviembre de 2026. Producción operativa, CV público V1.2 disponible y seis pruebas manuales de aceptación confirmadas. Auditoría Lighthouse y pruebas independientes multidispositivo pendientes de mantenimiento; sin puntuaciones inventadas. P01 iniciado en planificación; P02 planificado.
+V1.2 — P00 cerrado y aceptado funcionalmente por el propietario el 29 de noviembre de 2026. Producción operativa, CV público V1.2 disponible y seis pruebas manuales de aceptación confirmadas. Auditoría Lighthouse y pruebas independientes multidispositivo pendientes de mantenimiento; sin puntuaciones inventadas. P01 Expense Tracker V1.0 cerrado e incorporado al catálogo; P02 Weather App iniciado en planificación.
 
 [Portafolio en Vercel](https://developer-portfolio-kappa-eosin.vercel.app)
 
