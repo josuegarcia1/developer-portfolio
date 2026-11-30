@@ -12,4 +12,16 @@ export const projects: Project[] = [{
   imageAlt: "Captura real del dashboard de Expense Tracker con historial ficticio",
   repositoryUrl: "https://github.com/josuegarcia1/expense-tracker",
   demoUrl: "https://expense-tracker-five-cyan-82.vercel.app"
+}, {
+  slug: "weather-app",
+  title: "Weather App",
+  description: "Aplicación meteorológica internacional con pronósticos reales, búsqueda de ciudades y favoritos.",
+  solution: "Consulta el clima de distintas ciudades, visualiza pronósticos de 24 horas y siete días y conserva datos recientes ante fallos de conexión.",
+  technologies: ["React", "TypeScript", "Vite", "Open-Meteo", "LocalStorage", "Vitest", "Playwright"],
+  features: ["Datos reales de Open-Meteo y búsqueda internacional", "Pronósticos horarios y semanales, indicadores y gráficos", "Favoritos y preferencias de unidades persistentes", "Caché validada, renovación periódica y control de peticiones simultáneas", "12 pruebas unitarias y 30 combinaciones responsive comprobadas"],
+  architecture: "Componentes funcionales y hooks tipados, arquitectura por funcionalidades, contratos de API, cancelación de peticiones y persistencia local. V1.0 aceptada funcionalmente; Safari, rendimiento Lighthouse y ampliación accesible pendientes de mantenimiento.",
+  image: "/images/weather-app.jpg",
+  imageAlt: "Captura real de Weather App V0.3 con pronóstico de Santiago",
+  repositoryUrl: "https://github.com/josuegarcia1/weather-app",
+  demoUrl: "https://weather-app-telefonia2.vercel.app"
 }];
