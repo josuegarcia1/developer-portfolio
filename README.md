@@ -42,7 +42,7 @@ Sin backend, base de datos ni autenticación.
 
 ## Estado
 
-V1.2 — P00 cerrado y aceptado funcionalmente por el propietario el 29 de noviembre de 2026. Producción operativa, CV público V1.2 disponible y seis pruebas manuales de aceptación confirmadas. Auditoría Lighthouse y pruebas independientes multidispositivo pendientes de mantenimiento; sin puntuaciones inventadas. P01 Expense Tracker V1.0 cerrado e incorporado al catálogo; P02 Weather App V1.0 cerrado e incorporado al catálogo; P03 Product Catalog V1.0 cerrado e incorporado al catálogo; CI y QA avanzada diferidas. P04 Task Manager es el siguiente proyecto.
+V1.2 — P00 cerrado y aceptado funcionalmente por el propietario el 29 de noviembre de 2026. Producción operativa, CV público V1.2 disponible y seis pruebas manuales de aceptación confirmadas. Auditoría Lighthouse y pruebas independientes multidispositivo pendientes de mantenimiento; sin puntuaciones inventadas. P01 Expense Tracker V1.0 cerrado e incorporado al catálogo; P02 Weather App V1.0 cerrado e incorporado al catálogo; P03 Product Catalog V1.0 cerrado e incorporado al catálogo; CI y QA avanzada diferidas. P04 Task Manager V1.0 publicado e incorporado; validación interactiva y QA avanzada pendientes de mantenimiento. P05 Inventory Manager es el siguiente proyecto.
 
 [Portafolio en Vercel](https://developer-portfolio-kappa-eosin.vercel.app)
 
