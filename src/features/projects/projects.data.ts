@@ -24,4 +24,16 @@ export const projects: Project[] = [{
   imageAlt: "Captura real de Weather App V0.3 con pronóstico de Santiago",
   repositoryUrl: "https://github.com/josuegarcia1/weather-app",
   demoUrl: "https://weather-app-telefonia2.vercel.app"
+}, {
+  slug: "product-catalog",
+  title: "Product Catalog",
+  description: "Catálogo responsive de tecnología y accesorios electrónicos con 24 productos organizados en seis categorías.",
+  solution: "Permite descubrir, comparar y consultar productos mediante búsqueda, filtros combinados, ordenamiento y fichas técnicas, sin cuentas ni backend.",
+  technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "LocalStorage"],
+  features: ["Catálogo de 24 productos y seis categorías", "Buscador, filtros, ordenamiento y paginación", "Fichas técnicas con galería y productos relacionados", "Favoritos con persistencia local", "Metadatos SEO y sitemap de 26 rutas"],
+  architecture: "Next.js App Router y arquitectura modular por funcionalidades, componentes React tipados y persistencia local. Publicado en Vercel; validación HTTP y compilación completadas, pruebas avanzadas de navegador y CI diferidas.",
+  image: "/images/product-catalog.svg",
+  imageAlt: "Ilustración editorial de Product Catalog",
+  repositoryUrl: "https://github.com/josuegarcia1/product-catalog",
+  demoUrl: "https://product-catalog-zeta-dun.vercel.app"
 }];
