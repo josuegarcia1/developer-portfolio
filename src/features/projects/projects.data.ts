@@ -36,4 +36,16 @@ export const projects: Project[] = [{
   imageAlt: "Ilustración editorial de Product Catalog",
   repositoryUrl: "https://github.com/josuegarcia1/product-catalog",
   demoUrl: "https://product-catalog-zeta-dun.vercel.app"
+}, {
+  slug: "task-manager",
+  title: "Task Manager",
+  description: "Gestor personal de tareas desarrollado con Flutter y GetX, con prioridades, categorías, fechas límite y persistencia local.",
+  solution: "Organiza tareas personales, de trabajo y estudios sin cuentas ni backend, mediante una interfaz reactiva y un resumen de progreso.",
+  technologies: ["Flutter", "Dart", "GetX", "SharedPreferences", "Material 3"],
+  features: ["Crear, editar y eliminar tareas", "Estados, prioridades y categorías", "Búsqueda y filtros combinados", "Fechas límite y resumen de progreso", "Persistencia local mediante SharedPreferences"],
+  architecture: "Modelo de dominio inmutable, repositorio de persistencia, controlador GetX y widgets Stateless/GetView. Flutter Web compilado y publicado en Vercel; interacción real, pruebas unitarias y builds nativos pendientes de comprobación.",
+  image: "/images/task-manager.svg",
+  imageAlt: "Ilustración conceptual del gestor de tareas; no es una captura de pantalla",
+  repositoryUrl: "https://github.com/josuegarcia1/task-manager",
+  demoUrl: "https://task-manager-eosin-six.vercel.app"
 }];
