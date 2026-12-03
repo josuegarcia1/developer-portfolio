@@ -10,3 +10,6 @@ Task Manager V1.0 publicado en Flutter Web: https://task-manager-eosin-six.verce
 
 ## 03/12/2026 — P05: aprobación y publicación
 Inventory Manager D04 aprobado por el propietario y publicado: https://inventory-manager-dusky-ten.vercel.app. PR #1 integrado en master (a8be1a05525a54d0d6bfebcc935b09fa8c2e5640). Vercel dpl_2DFu5iSNCc5pHFLEp9RP42aUvL15 READY, 7 comprobaciones HTTP aprobadas. CI 47162565364: 8/8 backend y cuatro vistas en escritorio, tablet y móvil. Captura real recortada y optimizada WebP (480x300). Ficha P05 añadida al catálogo; verificación de despliegue P00 pendiente. Lockfile recuperado sin commit y baseline Prisma de producción pendientes de mantenimiento. No iniciar P06 hasta confirmar publicación P05. CV intacto.
+
+### Confirmación de publicación P00
+Vercel dpl_4AAWqNqxxwYnHZB7JbsFFEpnLvop READY; lint sin advertencias y compilación aprobados. Inicio, catálogo, ficha P05, cuatro fichas anteriores e imagen WebP HTTP 200; enlaces demo y GitHub verificados. CV conserva SHA de archivo Vercel 4ab05706e507ee392d0b570cb9901eeab5e67406. P00–P05 cerrados para el alcance del portafolio: 6/11 (54.5%). Mantenimiento P05: lockfile recuperado y baseline Prisma pendiente, sin tag semver. P06 siguiente, planificación registrada y no iniciado. No gastos adicionales contratados.
