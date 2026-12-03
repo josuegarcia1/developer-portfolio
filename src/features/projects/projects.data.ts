@@ -48,4 +48,31 @@ export const projects: Project[] = [{
   imageAlt: "Ilustración conceptual del gestor de tareas; no es una captura de pantalla",
   repositoryUrl: "https://github.com/josuegarcia1/task-manager",
   demoUrl: "https://task-manager-eosin-six.vercel.app"
+}, {
+  "slug": "inventory-manager",
+  "title": "Inventory Manager",
+  "description": "Aplicación full-stack de gestión de inventario para un taller técnico, con catálogo, categorías, movimientos y alertas de existencias.",
+  "solution": "Centraliza el control de inventario mediante una interfaz editorial responsive y una API REST conectada a PostgreSQL. La demo pública permite consultar datos ficticios sin modificar existencias.",
+  "technologies": [
+    "Node.js",
+    "Express",
+    "TypeScript",
+    "Prisma ORM",
+    "PostgreSQL",
+    "Supabase",
+    "JavaScript",
+    "Playwright"
+  ],
+  "features": [
+    "Dashboard con indicadores y distribución de stock por categoría",
+    "Catálogo con búsqueda, filtros, paginación y alertas de stock bajo",
+    "Historial de entradas y salidas de inventario",
+    "API con escrituras autenticadas y transacciones atómicas; demo pública de solo lectura",
+    "8 pruebas de backend aprobadas y cuatro pantallas verificadas en escritorio, tablet y móvil"
+  ],
+  "architecture": "Backend modular Express y TypeScript, servicios de dominio, Prisma ORM y PostgreSQL en Supabase con rol de lectura y RLS. Control de stock concurrente y rollback comprobados; frontend HTML/CSS/JavaScript D04 aprobado y publicado en Vercel. Lockfile y baseline de migraciones del entorno alojado pendientes de mantenimiento.",
+  "image": "/images/inventory-manager.webp",
+  "imageAlt": "Captura real del dashboard D04 de Inventory Manager con datos ficticios de PostgreSQL",
+  "repositoryUrl": "https://github.com/josuegarcia1/inventory-manager",
+  "demoUrl": "https://inventory-manager-dusky-ten.vercel.app"
 }];
