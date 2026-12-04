@@ -2,8 +2,8 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 
-export const resumeUrl = "/cv/CV_Josue_Garcia_Publico_V1.2_revision.pdf";
-const approvedHash = "127323620c8600cc0fdcba2adb11e84c1305eb069e910933f11f75a567820454";
+export const resumeUrl = "/cv/CV_Josue_Garcia_Software_Developer_V2.2_ATS.pdf";
+const approvedHash = "7d733e03ab5b6512780520bb49e04997564be9a84148b8d28e22861cfd2b617c";
 
 // Only expose the exact public PDF approved by the owner.
 export function hasApprovedResume(): boolean {

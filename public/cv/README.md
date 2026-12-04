@@ -1,8 +1,8 @@
 # CV público
 
-Archivo autorizado: CV_Josue_Garcia_Publico_V1.2_revision.pdf
-Tamaño: 82006 bytes.
-SHA-256: 127323620c8600cc0fdcba2adb11e84c1305eb069e910933f11f75a567820454
-Git blob: 23f14851bc039c3758404098f055cfe13265b1f3
+Archivo autorizado V2.2: CV_Josue_Garcia_Software_Developer_V2.2_ATS.pdf
+Tamaño esperado: 68489 bytes.
+SHA-256: 7d733e03ab5b6512780520bb49e04997564be9a84148b8d28e22861cfd2b617c
+Git blob esperado: a4089ab4cfebb0e9f9aa8de995c7cdf685e743d2
 
-Verificado contra el PDF entregado al propietario. No cargar CV privados.
+Huella calculada sobre el PDF aprobado por el propietario. Cargar el archivo exacto y verificar antes de publicar. V1.2 conservada como versión anterior. No cargar CV privados.
